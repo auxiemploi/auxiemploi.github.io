@@ -1,0 +1,1 @@
+{ "name": "auxiemploi", "private": true, "type": "module", "scripts": { "build": "node build.mjs", "test": "node test/verifie.mjs" }, "dependencies": { "@etalab/decoupage-administratif": "5.2.0" } }
