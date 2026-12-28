@@ -88,7 +88,7 @@ const page = ({ p, title, desc, main, nav = "", noindex = false, script = null }
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="google-site-verification" content="H6Tf9gEnxP6_7LbrVC1wEhC4NzYgX1JI2ssAyd1AsRM">
+<meta name="google-site-verification" content="hCOY-2nAgiODD8l2qV4QNh9Wy57wIB6wdIUP90BXKvQ">
 <title>${esc(title)} | AuxiEmploi</title>
 <meta name="description" content="${esc(desc)}">
 ${noindex ? '<meta name="robots" content="noindex, follow">' : `<link rel="canonical" href="${URLB}${p}">`}
