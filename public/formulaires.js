@@ -2,7 +2,7 @@
   const configNode = document.getElementById("auxi-config");
   if (!configNode) return;
   const config = JSON.parse(configNode.textContent);
-  const contact = config.contact || "contact@auxiemploi.fr";
+  const contact = config.contact || "contact.auxiemploi@gmail.com";
   const forms = document.querySelectorAll("form[data-static-form]");
   if (!forms.length) return;
 
